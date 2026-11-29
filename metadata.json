@@ -1,0 +1,6 @@
+{
+  "name": "BolPath",
+  "description": "Voice-first session notes and parent update assistant for pediatric therapy centers in India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
